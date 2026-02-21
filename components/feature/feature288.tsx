@@ -2,7 +2,7 @@ import React from "react";
 
 import { cn } from "@/lib/utils";
 
-import { LinkPreview } from "@/components/link-preview";
+import { LinkPreview } from "@/components/footer/link-preview";
 
 interface Feature288Props {
   className?: string;
